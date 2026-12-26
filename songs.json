@@ -26335,12 +26335,15 @@
       "title": "Vínečko bílé",
       "slug": "vinecko-bile",
       "author": "moravská lidová",
-      "chords": [],
+      "chords": [
+        "D",
+        "A",
+        "G"
+      ],
       "tags": {
         "capo": false,
         "language": "CZ"
       },
-      "status": "k-vytvoreni",
       "note": "moravská lidová",
       "sources": [
         {
@@ -26351,7 +26354,22 @@
             "G"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "D",
+          "A"
+        ],
+        [
+          "D",
+          "G"
+        ],
+        [
+          "A",
+          "D"
+        ]
+      ],
+      "added": "2026-12-26"
     },
     {
       "title": "Víno",
