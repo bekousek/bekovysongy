@@ -19153,12 +19153,22 @@
       "title": "Pane prezidente",
       "slug": "pane-prezidente",
       "author": "Jaromír Nohavica",
-      "chords": [],
+      "chords": [
+        "D",
+        "Dsus4",
+        "Emi",
+        "Emi7",
+        "A",
+        "Asus4/A",
+        "Dsus2",
+        "G",
+        "G6",
+        "Ami"
+      ],
       "tags": {
         "capo": false,
         "language": "CZ"
       },
-      "status": "k-vytvoreni",
       "sources": [
         {
           "url": "https://akordy.kytary.cz/song/pane-prezidente",
@@ -19187,7 +19197,36 @@
             "A"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "D",
+          "Dsus4",
+          "D",
+          "Emi",
+          "Emi7",
+          "Emi",
+          "A",
+          "Asus4/A",
+          "A",
+          "D",
+          "Dsus2"
+        ],
+        [
+          "G",
+          "G6",
+          "G",
+          "Ami",
+          "Asus4/A",
+          "Ami",
+          "D",
+          "Dsus4",
+          "D",
+          "G",
+          "G6"
+        ]
+      ],
+      "added": "2026-12-27"
     },
     {
       "title": "Panenka",
