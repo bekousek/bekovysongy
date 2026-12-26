@@ -11926,12 +11926,15 @@
       "title": "Když náš táta hrál",
       "slug": "kdyz-nas-tata-hral",
       "author": "Greenhorns",
-      "chords": [],
+      "chords": [
+        "G",
+        "C",
+        "D"
+      ],
       "tags": {
         "capo": false,
         "language": "CZ"
       },
-      "status": "k-vytvoreni",
       "sources": [
         {
           "url": "https://akordy.kytary.cz/song/kdyz-nas-tata-hral",
@@ -11949,7 +11952,17 @@
             "D7"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "G",
+          "C",
+          "G",
+          "D",
+          "G"
+        ]
+      ],
+      "added": "2026-12-27"
     },
     {
       "title": "Když se načančám",
