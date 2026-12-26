@@ -10013,12 +10013,17 @@
       "title": "Jarní tání",
       "slug": "jarni-tani",
       "author": "Brontosauři",
-      "chords": [],
+      "chords": [
+        "Ami",
+        "Dmi",
+        "C",
+        "F",
+        "E"
+      ],
       "tags": {
         "capo": false,
         "language": "CZ"
       },
-      "status": "k-vytvoreni",
       "sources": [
         {
           "url": "https://tabs.ultimate-guitar.com/tab/2711277",
@@ -10030,7 +10035,40 @@
             "E"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "Ami",
+          "Dmi",
+          "C"
+        ],
+        [
+          "Ami",
+          "Dmi",
+          "C",
+          "F",
+          "Dmi",
+          "E"
+        ],
+        [
+          "F",
+          "C"
+        ],
+        [
+          "E",
+          "Ami",
+          "Dmi",
+          "F"
+        ],
+        [
+          "E",
+          "Ami",
+          "F",
+          "E",
+          "Ami"
+        ]
+      ],
+      "added": "2026-12-27"
     },
     {
       "title": "Jaro",
