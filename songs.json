@@ -9633,12 +9633,17 @@
       "title": "I'm yours",
       "slug": "i-m-yours",
       "author": "Jason Mraz",
-      "chords": [],
+      "chords": [
+        "C",
+        "G",
+        "D",
+        "Emi",
+        "A7"
+      ],
       "tags": {
         "capo": false,
         "language": "EN"
       },
-      "status": "k-vytvoreni",
       "sources": [
         {
           "url": "https://akordy.kytary.cz/song/i-m-yours",
@@ -9661,7 +9666,30 @@
             "G/B"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "C"
+        ],
+        [
+          "G",
+          "D",
+          "Emi",
+          "C"
+        ],
+        [
+          "A7"
+        ],
+        [
+          "G",
+          "D",
+          "Emi",
+          "D",
+          "C",
+          "A7"
+        ]
+      ],
+      "added": "2026-12-26"
     },
     {
       "title": "Impossible",
