@@ -3409,12 +3409,18 @@
       "title": "Chemie",
       "slug": "chemie",
       "author": "Xindl X",
-      "chords": [],
+      "chords": [
+        "Ami",
+        "Ami/G",
+        "F",
+        "G",
+        "Amiadd9",
+        "E"
+      ],
       "tags": {
         "capo": false,
         "language": "CZ"
       },
-      "status": "k-vytvoreni",
       "sources": [
         {
           "url": "https://akordy.kytary.cz/song/chemie",
@@ -3435,7 +3441,41 @@
             "E"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "Ami",
+          "Ami/G",
+          "F",
+          "G"
+        ],
+        [
+          "F",
+          "G",
+          "Ami",
+          "Amiadd9",
+          "F",
+          "E",
+          "Ami"
+        ],
+        [
+          "F",
+          "G",
+          "Ami",
+          "Amiadd9",
+          "F",
+          "G",
+          "E"
+        ],
+        [
+          "Ami",
+          "Ami/G",
+          "F",
+          "G",
+          "Ami"
+        ]
+      ],
+      "added": "2026-12-26"
     },
     {
       "title": "Chlapi sú",
