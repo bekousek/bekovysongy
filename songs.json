@@ -10361,12 +10361,15 @@
       "title": "Jede jede mašinka",
       "slug": "jede-jede-masinka",
       "author": "Maxim Turbulenc",
-      "chords": [],
+      "chords": [
+        "G",
+        "C",
+        "D"
+      ],
       "tags": {
         "capo": false,
         "language": "CZ"
       },
-      "status": "k-vytvoreni",
       "sources": [
         {
           "url": "https://akordy.kytary.cz/song/jede-jede-masinka",
@@ -10384,7 +10387,23 @@
             "D"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "G",
+          "C"
+        ],
+        [
+          "D",
+          "C",
+          "G",
+          "C",
+          "D",
+          "C",
+          "G"
+        ]
+      ],
+      "added": "2026-12-27"
     },
     {
       "title": "Jede traktor",
