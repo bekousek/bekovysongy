@@ -3541,12 +3541,20 @@
       "title": "Chop Suey!",
       "slug": "chop-suey",
       "author": "System of a Down",
-      "chords": [],
+      "chords": [
+        "Gmi",
+        "Ami",
+        "F",
+        "Eb",
+        "F#mi",
+        "B",
+        "Fmi",
+        "Emi"
+      ],
       "tags": {
         "capo": false,
         "language": "EN"
       },
-      "status": "k-vytvoreni",
       "sources": [
         {
           "url": "https://tabs.ultimate-guitar.com/tab/system-of-a-down/chop-suey-chords-887539",
@@ -3561,7 +3569,51 @@
             "Emi"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "Gmi",
+          "Ami",
+          "F",
+          "Eb",
+          "Gmi",
+          "F#mi",
+          "B",
+          "Ami"
+        ],
+        [
+          "Gmi",
+          "F#mi",
+          "Gmi"
+        ],
+        [
+          "Eb",
+          "B",
+          "Eb",
+          "Gmi"
+        ],
+        [
+          "Gmi",
+          "Eb",
+          "B",
+          "Eb"
+        ],
+        [
+          "Gmi",
+          "Fmi"
+        ],
+        [
+          "Gmi",
+          "Eb",
+          "B",
+          "Eb",
+          "Gmi",
+          "Emi",
+          "B",
+          "Eb"
+        ]
+      ],
+      "added": "2026-12-26"
     },
     {
       "title": "Chválím tě, Země má",
