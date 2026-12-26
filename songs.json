@@ -7313,12 +7313,16 @@
       "title": "Kopu dál",
       "slug": "kopu-dal",
       "author": "Cvrček 55",
-      "chords": [],
+      "chords": [
+        "D",
+        "A",
+        "E",
+        "G"
+      ],
       "tags": {
         "capo": false,
         "language": "CZ"
       },
-      "status": "k-vytvoreni",
       "sources": [
         {
           "url": "https://tabs.ultimate-guitar.com/tab/5779751",
@@ -7329,18 +7333,38 @@
             "G"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "D",
+          "A",
+          "E",
+          "G"
+        ],
+        [
+          "A",
+          "E",
+          "G",
+          "D"
+        ]
+      ],
+      "added": "2026-12-27"
     },
     {
       "title": "Letní tlení",
       "slug": "letni-tleni",
       "author": "Vypsaná fiXa",
-      "chords": [],
+      "chords": [
+        "Emi",
+        "Asus4",
+        "C",
+        "Ami7",
+        "G"
+      ],
       "tags": {
         "capo": false,
         "language": "CZ"
       },
-      "status": "k-vytvoreni",
       "sources": [
         {
           "url": "https://tabs.ultimate-guitar.com/tab/5390817",
@@ -7352,7 +7376,36 @@
             "G"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "Emi",
+          "Asus4"
+        ],
+        [
+          "Emi",
+          "C"
+        ],
+        [
+          "Ami7"
+        ],
+        [
+          "Ami7",
+          "G",
+          "C",
+          "Emi"
+        ],
+        [
+          "Emi",
+          "Asus4",
+          "C",
+          "G",
+          "Emi",
+          "Asus4",
+          "C"
+        ]
+      ],
+      "added": "2026-12-27"
     },
     {
       "title": "Láska",
@@ -7380,12 +7433,16 @@
       "title": "Mimořádná linka",
       "slug": "mimoradna-linka",
       "author": "Hana Zagorová",
-      "chords": [],
+      "chords": [
+        "H",
+        "G#mi",
+        "F#",
+        "E"
+      ],
       "tags": {
         "capo": false,
         "language": "CZ"
       },
-      "status": "k-vytvoreni",
       "sources": [
         {
           "url": "https://akordy.kytary.cz/song/mimoradna-linka",
@@ -7396,18 +7453,60 @@
             "E"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "H",
+          "G#mi"
+        ],
+        [
+          "H",
+          "F#",
+          "E"
+        ],
+        [
+          "H",
+          "G#mi",
+          "F#"
+        ],
+        [
+          "H",
+          "E",
+          "H",
+          "F#"
+        ],
+        [
+          "H",
+          "F#",
+          "E",
+          "F#"
+        ],
+        [
+          "G#mi",
+          "E",
+          "F#",
+          "H"
+        ]
+      ],
+      "added": "2026-12-27"
     },
     {
       "title": "Modrá",
       "slug": "modra-2",
       "author": "Jana Kirschner",
-      "chords": [],
+      "chords": [
+        "G",
+        "C",
+        "D",
+        "Emi",
+        "A",
+        "Hmi",
+        "Ami"
+      ],
       "tags": {
         "capo": false,
         "language": "SK"
       },
-      "status": "k-vytvoreni",
       "sources": [
         {
           "url": "https://akordy.kytary.cz/song/modra-2",
@@ -7431,7 +7530,31 @@
             "A"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "G",
+          "C",
+          "D",
+          "G"
+        ],
+        [
+          "Emi",
+          "D",
+          "G",
+          "A",
+          "Emi",
+          "D"
+        ],
+        [
+          "Hmi",
+          "Ami",
+          "Hmi",
+          "C",
+          "G"
+        ]
+      ],
+      "added": "2026-12-27"
     },
     {
       "title": "Nejkratší cesta",
@@ -11813,12 +11936,15 @@
       "title": "Když jde malý bobr spát",
       "slug": "kdyz-jde-maly-bobr-spat",
       "author": "Petr Skoumal",
-      "chords": [],
+      "chords": [
+        "D",
+        "A",
+        "G"
+      ],
       "tags": {
         "capo": false,
         "language": "CZ"
       },
-      "status": "k-vytvoreni",
       "sources": [
         {
           "url": "https://tabs.ultimate-guitar.com/tab/2795548",
@@ -11828,7 +11954,19 @@
             "G"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "D",
+          "A",
+          "G"
+        ],
+        [
+          "A",
+          "D"
+        ]
+      ],
+      "added": "2026-12-27"
     },
     {
       "title": "Když jsem já sloužil",
@@ -12805,12 +12943,15 @@
       "title": "Krysař",
       "slug": "krysar",
       "author": "Znouzectnost",
-      "chords": [],
+      "chords": [
+        "Ami",
+        "G",
+        "F"
+      ],
       "tags": {
         "capo": false,
         "language": "CZ"
       },
-      "status": "k-vytvoreni",
       "sources": [
         {
           "url": "https://tabs.ultimate-guitar.com/tab/3580424",
@@ -12820,7 +12961,18 @@
             "F"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "Ami"
+        ],
+        [
+          "Ami",
+          "G",
+          "F"
+        ]
+      ],
+      "added": "2026-12-27"
     },
     {
       "title": "Král a klaun",
@@ -13147,12 +13299,16 @@
       "title": "Křídla z mýdla",
       "slug": "kridla-z-mydla",
       "author": "Kryštof",
-      "chords": [],
+      "chords": [
+        "A",
+        "F#mi",
+        "D",
+        "Hmi"
+      ],
       "tags": {
         "capo": false,
         "language": "CZ"
       },
-      "status": "k-vytvoreni",
       "sources": [
         {
           "url": "https://akordy.kytary.cz/song/kridla-z-mydla",
@@ -13172,7 +13328,21 @@
             "Hmi"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "A",
+          "F#mi",
+          "D"
+        ],
+        [
+          "Hmi",
+          "A",
+          "F#mi",
+          "D"
+        ]
+      ],
+      "added": "2026-12-27"
     },
     {
       "title": "L.A.G. song",
@@ -13239,12 +13409,15 @@
       "title": "Ladovská zima",
       "slug": "ladovska-zima",
       "author": "Jaromír Nohavica",
-      "chords": [],
+      "chords": [
+        "Cadd2",
+        "G6",
+        "Dsus2"
+      ],
       "tags": {
         "capo": false,
         "language": "CZ"
       },
-      "status": "k-vytvoreni",
       "sources": [
         {
           "url": "https://akordy.kytary.cz/song/ladovska-zima",
@@ -13262,18 +13435,50 @@
             "Dsus2"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "Cadd2",
+          "G6",
+          "Dsus2",
+          "G6"
+        ],
+        [
+          "Dsus2",
+          "G6",
+          "Cadd2",
+          "G6",
+          "Dsus2",
+          "G6"
+        ]
+      ],
+      "added": "2026-12-27"
     },
     {
       "title": "Lady Carneval",
       "slug": "lady-carneval",
       "author": "Karel Gott",
-      "chords": [],
+      "chords": [
+        "C",
+        "G7",
+        "D7",
+        "Dmi7",
+        "Ami",
+        "Fmi7",
+        "B7",
+        "Eb",
+        "Ab",
+        "Fmi",
+        "G",
+        "Db",
+        "Ab7",
+        "Eb7",
+        "Db7"
+      ],
       "tags": {
         "capo": false,
         "language": "CZ"
       },
-      "status": "k-vytvoreni",
       "sources": [
         {
           "url": "https://akordy.kytary.cz/song/lady-carneval",
@@ -13313,7 +13518,48 @@
             "C#"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "C",
+          "G7",
+          "C",
+          "D7",
+          "G7"
+        ],
+        [
+          "Dmi7",
+          "G7",
+          "C",
+          "Ami",
+          "Dmi7",
+          "G7",
+          "C",
+          "Fmi7",
+          "B7",
+          "Eb",
+          "Ab",
+          "Fmi",
+          "G"
+        ],
+        [
+          "C",
+          "G7",
+          "C",
+          "D7",
+          "G7",
+          "C"
+        ],
+        [
+          "Db",
+          "Ab7",
+          "Db",
+          "Eb7",
+          "Ab7",
+          "Db7"
+        ]
+      ],
+      "added": "2026-12-27"
     },
     {
       "title": "Lavina",
@@ -13509,12 +13755,19 @@
       "title": "Let her go",
       "slug": "let-her-go",
       "author": "Passenger",
-      "chords": [],
+      "chords": [
+        "G",
+        "F",
+        "Ami",
+        "C",
+        "D",
+        "Emi",
+        "Hmi"
+      ],
       "tags": {
         "capo": false,
         "language": "EN"
       },
-      "status": "k-vytvoreni",
       "sources": [
         {
           "url": "https://akordy.kytary.cz/song/let-her-go",
@@ -13538,7 +13791,34 @@
             "Emi"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "G",
+          "F",
+          "G",
+          "Ami"
+        ],
+        [
+          "C",
+          "G",
+          "D",
+          "Emi",
+          "C",
+          "G",
+          "D"
+        ],
+        [
+          "Emi",
+          "C",
+          "D",
+          "Hmi",
+          "Emi",
+          "C",
+          "D"
+        ]
+      ],
+      "added": "2026-12-27"
     },
     {
       "title": "Let it go",
@@ -13673,12 +13953,19 @@
       "title": "Lhůta záruční",
       "slug": "lhuta-zarucni",
       "author": "Slza",
-      "chords": [],
+      "chords": [
+        "Ab",
+        "Bmi",
+        "Fmi",
+        "Db",
+        "Dbsus2",
+        "Dbmi/Ab",
+        "Dbsus4/Ab"
+      ],
       "tags": {
         "capo": false,
         "language": "CZ"
       },
-      "status": "k-vytvoreni",
       "sources": [
         {
           "url": "https://akordy.kytary.cz/song/lhuta-zarucni",
@@ -13703,7 +13990,38 @@
             "Cmi"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "Ab",
+          "Bmi",
+          "Fmi",
+          "Db"
+        ],
+        [
+          "Ab",
+          "Dbsus2"
+        ],
+        [
+          "Fmi",
+          "Bmi",
+          "Db",
+          "Ab",
+          "Bmi",
+          "Db",
+          "Dbmi/Ab",
+          "Dbsus4/Ab"
+        ],
+        [
+          "Bmi",
+          "Fmi",
+          "Db",
+          "Ab",
+          "Bmi",
+          "Fmi"
+        ]
+      ],
+      "added": "2026-12-27"
     },
     {
       "title": "Lieder",
@@ -13948,12 +14266,15 @@
       "title": "Lojza a Líza",
       "slug": "lojza-a-liza",
       "author": "Michal Tučný",
-      "chords": [],
+      "chords": [
+        "E",
+        "A",
+        "H7"
+      ],
       "tags": {
         "capo": false,
         "language": "CZ"
       },
-      "status": "k-vytvoreni",
       "sources": [
         {
           "url": "https://tabs.ultimate-guitar.com/tab/3393185",
@@ -13963,7 +14284,21 @@
             "H7"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "E",
+          "A"
+        ],
+        [
+          "H7",
+          "E",
+          "A",
+          "E",
+          "A"
+        ]
+      ],
+      "added": "2026-12-27"
     },
     {
       "title": "Lokomotiva",
@@ -13993,12 +14328,20 @@
       "title": "Lolita",
       "slug": "lolita",
       "author": "Kryštof",
-      "chords": [],
+      "chords": [
+        "E",
+        "F#mi7",
+        "A",
+        "H7",
+        "G#",
+        "C#mi",
+        "H",
+        "F#mi"
+      ],
       "tags": {
         "capo": false,
         "language": "CZ"
       },
-      "status": "k-vytvoreni",
       "sources": [
         {
           "url": "https://akordy.kytary.cz/song/lolita",
@@ -14013,18 +14356,44 @@
             "F#mi"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "E",
+          "F#mi7"
+        ],
+        [
+          "E",
+          "A",
+          "H7",
+          "E",
+          "G#",
+          "C#mi",
+          "A",
+          "H"
+        ],
+        [
+          "E",
+          "F#mi"
+        ]
+      ],
+      "added": "2026-12-27"
     },
     {
       "title": "Lonely Day",
       "slug": "lonely-day",
       "author": "System of a Down",
-      "chords": [],
+      "chords": [
+        "Ami",
+        "F",
+        "C",
+        "E7",
+        "G"
+      ],
       "tags": {
         "capo": false,
         "language": "EN"
       },
-      "status": "k-vytvoreni",
       "sources": [
         {
           "url": "https://akordy.kytary.cz/song/lonely-day",
@@ -14046,7 +14415,22 @@
             "D"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "Ami",
+          "F",
+          "C",
+          "E7"
+        ],
+        [
+          "F",
+          "E7",
+          "G",
+          "Ami"
+        ]
+      ],
+      "added": "2026-12-27"
     },
     {
       "title": "Lose yourself",
@@ -14079,12 +14463,22 @@
       "title": "Losing my religion",
       "slug": "losing-my-religion",
       "author": "R.E.M.",
-      "chords": [],
+      "chords": [
+        "F",
+        "G",
+        "Ami",
+        "C",
+        "Dsus2",
+        "Ami7",
+        "Emi",
+        "Dmi",
+        "Fmaj7",
+        "Ami/H"
+      ],
       "tags": {
         "capo": false,
         "language": "EN"
       },
-      "status": "k-vytvoreni",
       "sources": [
         {
           "url": "https://akordy.kytary.cz/song/losing-my-religion-2",
@@ -14113,7 +14507,62 @@
             "Dmi"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "F",
+          "G",
+          "Ami",
+          "C",
+          "Dsus2",
+          "F",
+          "G",
+          "Ami7",
+          "G"
+        ],
+        [
+          "Ami",
+          "Emi"
+        ],
+        [
+          "Dmi",
+          "G"
+        ],
+        [
+          "G",
+          "F",
+          "G",
+          "Ami",
+          "C",
+          "Dsus2",
+          "F",
+          "G",
+          "Ami",
+          "Ami7",
+          "G"
+        ],
+        [
+          "Ami",
+          "G",
+          "Fmaj7",
+          "G"
+        ],
+        [
+          "Dsus2",
+          "F",
+          "G",
+          "Ami",
+          "Ami/H",
+          "C",
+          "Dsus2",
+          "F",
+          "G",
+          "Ami",
+          "Ami7",
+          "G"
+        ]
+      ],
+      "added": "2026-12-27"
     },
     {
       "title": "Lovers on the Sun",
@@ -14243,12 +14692,19 @@
       "title": "Láska je láska",
       "slug": "laska-je-laska",
       "author": "Lucie Bílá",
-      "chords": [],
+      "chords": [
+        "G",
+        "C",
+        "Ami",
+        "H",
+        "B",
+        "A",
+        "D"
+      ],
       "tags": {
         "capo": false,
         "language": "CZ"
       },
-      "status": "k-vytvoreni",
       "sources": [
         {
           "url": "https://akordy.kytary.cz/song/laska-je-laska",
@@ -14262,7 +14718,30 @@
             "D"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "G",
+          "C"
+        ],
+        [
+          "Ami"
+        ],
+        [
+          "G",
+          "C",
+          "H",
+          "B",
+          "A",
+          "D"
+        ],
+        [
+          "G",
+          "C",
+          "Ami"
+        ]
+      ],
+      "added": "2026-12-27"
     },
     {
       "title": "Láska v housce",
@@ -14861,12 +15340,42 @@
       "title": "Marnivá sestřenice",
       "slug": "marniva-sestrenice",
       "author": "Jiří Suchý, Jiří Šlitr",
-      "chords": [],
+      "chords": [
+        "B",
+        "F7",
+        "B7",
+        "Eb",
+        "Ebmi",
+        "G7",
+        "C7",
+        "H",
+        "F#7",
+        "H7",
+        "E",
+        "Emi",
+        "G#",
+        "C#7",
+        "C",
+        "F",
+        "Fmi",
+        "A7",
+        "D7",
+        "C#",
+        "F#",
+        "F#mi",
+        "D#7",
+        "G#7",
+        "D",
+        "G",
+        "Gmi",
+        "E7",
+        "D#",
+        "G#mi"
+      ],
       "tags": {
         "capo": false,
         "language": "CZ"
       },
-      "status": "k-vytvoreni",
       "authors": [
         "Jiří Suchý",
         "Jiří Šlitr"
@@ -14907,7 +15416,88 @@
             "G#mi"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "B",
+          "F7",
+          "B",
+          "B7",
+          "Eb",
+          "Ebmi",
+          "B",
+          "G7",
+          "C7",
+          "F7",
+          "B"
+        ],
+        [
+          "H",
+          "F#7",
+          "H",
+          "H7",
+          "E",
+          "Emi",
+          "H",
+          "G#",
+          "C#7",
+          "F#7",
+          "H"
+        ],
+        [
+          "C",
+          "G7",
+          "C",
+          "C7",
+          "F",
+          "Fmi",
+          "C",
+          "A7",
+          "D7",
+          "G7",
+          "C"
+        ],
+        [
+          "C#",
+          "G#",
+          "C#",
+          "C#7",
+          "F#",
+          "F#mi",
+          "C#",
+          "B7",
+          "D#7",
+          "G#7",
+          "C#"
+        ],
+        [
+          "D",
+          "A7",
+          "D",
+          "D7",
+          "G",
+          "Gmi",
+          "D",
+          "H",
+          "E7",
+          "A7",
+          "D"
+        ],
+        [
+          "D#",
+          "B7",
+          "D#",
+          "D#7",
+          "G#",
+          "G#mi",
+          "D#",
+          "C7",
+          "F7",
+          "B7",
+          "D#"
+        ]
+      ],
+      "added": "2026-12-27"
     },
     {
       "title": "Matahari",
@@ -15098,12 +15688,21 @@
       "title": "Medvědi nevědí",
       "slug": "medvedi-nevedi",
       "author": "Ivan Mládek",
-      "chords": [],
+      "chords": [
+        "Emi",
+        "Ami",
+        "H",
+        "D",
+        "G",
+        "G7",
+        "C",
+        "C#dim",
+        "E"
+      ],
       "tags": {
         "capo": false,
         "language": "CZ"
       },
-      "status": "k-vytvoreni",
       "sources": [
         {
           "url": "https://akordy.kytary.cz/song/medvedi-nevedi",
@@ -15133,7 +15732,35 @@
             "A7"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "Emi",
+          "Ami",
+          "Emi",
+          "H"
+        ],
+        [
+          "Emi",
+          "H",
+          "Emi"
+        ],
+        [
+          "D",
+          "G"
+        ],
+        [
+          "G7",
+          "C",
+          "C#dim",
+          "G",
+          "E",
+          "Ami",
+          "D",
+          "G"
+        ]
+      ],
+      "added": "2026-12-27"
     },
     {
       "title": "Mezi horami",
@@ -15326,12 +15953,17 @@
       "title": "Mimorealita",
       "slug": "mimorealita",
       "author": "Tomáš Klus",
-      "chords": [],
+      "chords": [
+        "Emi",
+        "C",
+        "G",
+        "D",
+        "Cadd9"
+      ],
       "tags": {
         "capo": false,
         "language": "CZ"
       },
-      "status": "k-vytvoreni",
       "sources": [
         {
           "url": "https://akordy.kytary.cz/song/mimorealita",
@@ -15353,7 +15985,38 @@
             "C2"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "Emi",
+          "C",
+          "G",
+          "D"
+        ],
+        [
+          "Emi",
+          "Cadd9",
+          "G",
+          "D"
+        ],
+        [
+          "G",
+          "D",
+          "Emi",
+          "Cadd9"
+        ],
+        [
+          "Emi",
+          "C",
+          "G",
+          "D",
+          "Emi",
+          "Cadd9",
+          "G",
+          "D"
+        ]
+      ],
+      "added": "2026-12-27"
     },
     {
       "title": "Misty Mountains cold",
@@ -15482,12 +16145,24 @@
       "title": "Modlitba pro Martu",
       "slug": "modlitba-pro-martu",
       "author": "Marta Kubišová",
-      "chords": [],
+      "chords": [
+        "G",
+        "Ami",
+        "Hmi",
+        "C",
+        "D",
+        "D7",
+        "F",
+        "Emi",
+        "C#dim",
+        "Dmi",
+        "B",
+        "A7"
+      ],
       "tags": {
         "capo": false,
         "language": "CZ"
       },
-      "status": "k-vytvoreni",
       "sources": [
         {
           "url": "https://akordy.kytary.cz/song/modlitba-pro-martu",
@@ -15523,7 +16198,53 @@
             "E7"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "G",
+          "Ami",
+          "Hmi",
+          "C",
+          "Hmi"
+        ],
+        [
+          "Ami",
+          "G"
+        ],
+        [
+          "Ami",
+          "Hmi",
+          "C",
+          "D",
+          "D7",
+          "F",
+          "D7",
+          "G",
+          "Ami",
+          "Hmi",
+          "C",
+          "G",
+          "D7",
+          "G"
+        ],
+        [
+          "F",
+          "G",
+          "C",
+          "F",
+          "G",
+          "Emi",
+          "C#dim",
+          "Dmi",
+          "B",
+          "A7",
+          "Dmi",
+          "Emi",
+          "Ami",
+          "D7"
+        ]
+      ],
+      "added": "2026-12-27"
     },
     {
       "title": "Modlitba pro partu",
@@ -16358,12 +17079,21 @@
       "title": "Měls mě vůbec rád",
       "slug": "mels-me-vubec-rad",
       "author": "Ewa Farna",
-      "chords": [],
+      "chords": [
+        "E",
+        "H",
+        "C#mi",
+        "A",
+        "F#",
+        "C#",
+        "D#mi",
+        "F#maj7/E",
+        "D"
+      ],
       "tags": {
         "capo": false,
         "language": "CZ"
       },
-      "status": "k-vytvoreni",
       "sources": [
         {
           "url": "https://akordy.kytary.cz/song/mels-me-vubec-rad",
@@ -16392,7 +17122,71 @@
             "D"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "E",
+          "H",
+          "C#mi",
+          "A"
+        ],
+        [
+          "C#mi",
+          "H",
+          "A"
+        ],
+        [
+          "H",
+          "F#",
+          "C#",
+          "D#mi",
+          "H"
+        ],
+        [
+          "F#",
+          "F#maj7/E",
+          "D#mi",
+          "C#",
+          "H",
+          "C#"
+        ],
+        [
+          "C#",
+          "D",
+          "E",
+          "H",
+          "C#",
+          "D",
+          "E",
+          "F#"
+        ],
+        [
+          "E",
+          "H",
+          "C#mi",
+          "A",
+          "F#",
+          "C#",
+          "D#mi",
+          "H"
+        ],
+        [
+          "F#",
+          "F#maj7/E",
+          "D#mi",
+          "C#",
+          "H",
+          "C#",
+          "E",
+          "H",
+          "C#mi",
+          "A",
+          "E",
+          "H",
+          "C#mi"
+        ]
+      ],
+      "added": "2026-12-27"
     },
     {
       "title": "Měsíc",
@@ -16989,12 +17783,16 @@
       "title": "Nebe",
       "slug": "nebe",
       "author": "Anna K",
-      "chords": [],
+      "chords": [
+        "A",
+        "C#mi",
+        "H",
+        "E"
+      ],
       "tags": {
         "capo": false,
         "language": "CZ"
       },
-      "status": "k-vytvoreni",
       "sources": [
         {
           "url": "https://akordy.kytary.cz/song/nebe-2",
@@ -17014,18 +17812,58 @@
             "F"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "A",
+          "C#mi"
+        ],
+        [
+          "H"
+        ],
+        [
+          "E",
+          "C#mi"
+        ],
+        [
+          "C#mi",
+          "A"
+        ],
+        [
+          "E",
+          "H",
+          "C#mi",
+          "E",
+          "A",
+          "H"
+        ],
+        [
+          "C#mi",
+          "E",
+          "A",
+          "H",
+          "E",
+          "H"
+        ]
+      ],
+      "added": "2026-12-27"
     },
     {
       "title": "Nebude to lahké",
       "slug": "nebude-to-lahke",
       "author": "Richard Müller",
-      "chords": [],
+      "chords": [
+        "Ami",
+        "G",
+        "Fmaj7",
+        "F/G",
+        "C",
+        "F"
+      ],
       "tags": {
         "capo": false,
         "language": "SK"
       },
-      "status": "k-vytvoreni",
       "sources": [
         {
           "url": "https://akordy.kytary.cz/song/nebude-to-lahke",
@@ -17048,7 +17886,40 @@
             "C"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "Ami",
+          "G"
+        ],
+        [
+          "Fmaj7",
+          "F/G"
+        ],
+        [
+          "C",
+          "G",
+          "Fmaj7",
+          "F/G",
+          "Fmaj7",
+          "F/G"
+        ],
+        [
+          "G",
+          "Ami"
+        ],
+        [
+          "F",
+          "G"
+        ],
+        [
+          "Ami",
+          "G",
+          "F",
+          "G"
+        ]
+      ],
+      "added": "2026-12-27"
     },
     {
       "title": "Nedotýkej se mě",
@@ -17207,12 +18078,17 @@
       "title": "Není nutno",
       "slug": "neni-nutno",
       "author": "Zdeněk Svěrák, Jaroslav Uhlíř (Tři veteráni)",
-      "chords": [],
+      "chords": [
+        "E",
+        "F#mi",
+        "H7",
+        "C#mi",
+        "A"
+      ],
       "tags": {
         "capo": false,
         "language": "CZ"
       },
-      "status": "k-vytvoreni",
       "sources": [
         {
           "url": "https://akordy.kytary.cz/song/neni-nutno",
@@ -17235,7 +18111,26 @@
             "G"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "E",
+          "F#mi",
+          "H7",
+          "E",
+          "H7"
+        ],
+        [
+          "C#mi",
+          "E"
+        ],
+        [
+          "C#mi",
+          "A",
+          "H7"
+        ]
+      ],
+      "added": "2026-12-27"
     },
     {
       "title": "Nesmělý chlapec",
