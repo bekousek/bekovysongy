@@ -10561,12 +10561,21 @@
       "title": "Jednou budem dál",
       "slug": "jednou-budem-dal",
       "author": "Spirituál Kvintet",
-      "chords": [],
+      "chords": [
+        "A",
+        "E",
+        "F#mi",
+        "E/G#",
+        "D",
+        "A/E",
+        "E7",
+        "C#mi",
+        "H7"
+      ],
       "tags": {
         "capo": false,
         "language": "CZ"
       },
-      "status": "k-vytvoreni",
       "sources": [
         {
           "url": "https://akordy.kytary.cz/song/jednou-budem-dal",
@@ -10593,7 +10602,47 @@
             "G7"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "A",
+          "E",
+          "F#mi",
+          "E/G#"
+        ],
+        [
+          "A",
+          "D"
+        ],
+        [
+          "E",
+          "F#mi",
+          "A",
+          "D",
+          "A/E",
+          "E7",
+          "A",
+          "D",
+          "E7"
+        ],
+        [
+          "C#mi",
+          "F#mi"
+        ],
+        [
+          "H7",
+          "E"
+        ],
+        [
+          "C#mi",
+          "F#mi",
+          "E",
+          "H7",
+          "E",
+          "E7"
+        ]
+      ],
+      "added": "2026-12-27"
     },
     {
       "title": "Jednou mi fotr povídá",
@@ -11124,12 +11173,18 @@
       "title": "Jó, třešně zrály",
       "slug": "jo-tresne-zraly",
       "author": "Waldemar Matuška",
-      "chords": [],
+      "chords": [
+        "G",
+        "D7",
+        "H7",
+        "Emi",
+        "Ami",
+        "C"
+      ],
       "tags": {
         "capo": false,
         "language": "CZ"
       },
-      "status": "k-vytvoreni",
       "sources": [
         {
           "url": "https://akordy.kytary.cz/song/jo-tresne-zraly",
@@ -11153,7 +11208,34 @@
             "C"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "G",
+          "D7",
+          "G",
+          "H7",
+          "Emi",
+          "Ami",
+          "D7",
+          "G",
+          "D7"
+        ],
+        [
+          "G",
+          "Emi",
+          "Ami",
+          "D7",
+          "G",
+          "H7",
+          "Emi",
+          "C",
+          "Ami",
+          "D7",
+          "G"
+        ]
+      ],
+      "added": "2026-12-27"
     },
     {
       "title": "Jóžin z bážin",
