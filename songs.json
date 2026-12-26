@@ -10815,12 +10815,17 @@
       "title": "Ještě jednu noc",
       "slug": "jeste-jednu-noc",
       "author": "Jelen",
-      "chords": [],
+      "chords": [
+        "E",
+        "F#mi",
+        "C#mi",
+        "H",
+        "A"
+      ],
       "tags": {
         "capo": false,
         "language": "CZ"
       },
-      "status": "k-vytvoreni",
       "sources": [
         {
           "url": "https://akordy.kytary.cz/song/jeste-jednu-noc",
@@ -10843,7 +10848,40 @@
             "A"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "E",
+          "F#mi",
+          "C#mi",
+          "H"
+        ],
+        [
+          "E",
+          "F#mi",
+          "C#mi",
+          "H",
+          "E",
+          "F#mi",
+          "C#mi"
+        ],
+        [
+          "C#mi",
+          "A",
+          "E",
+          "H"
+        ],
+        [
+          "F#mi",
+          "E",
+          "C#mi",
+          "H",
+          "F#mi",
+          "E",
+          "H"
+        ]
+      ],
+      "added": "2026-12-27"
     },
     {
       "title": "Ještěřice",
