@@ -10759,12 +10759,14 @@
       "title": "Já do lesa nepojedu",
       "slug": "ja-do-lesa-nepojedu",
       "author": "lidová",
-      "chords": [],
+      "chords": [
+        "B",
+        "F"
+      ],
       "tags": {
         "capo": false,
         "language": "CZ"
       },
-      "status": "k-vytvoreni",
       "note": "lidová",
       "sources": [
         {
@@ -10774,7 +10776,18 @@
             "F"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "B",
+          "F"
+        ],
+        [
+          "F",
+          "B"
+        ]
+      ],
+      "added": "2026-12-26"
     },
     {
       "title": "Já s tebou žít nebudu",
