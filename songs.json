@@ -13077,12 +13077,20 @@
       "title": "Kávu si osladím",
       "slug": "kavu-si-osladim",
       "author": "Karel Gott",
-      "chords": [],
+      "chords": [
+        "E",
+        "H7",
+        "E7",
+        "A",
+        "G#7",
+        "C#mi",
+        "F#7",
+        "F#mi7"
+      ],
       "tags": {
         "capo": false,
         "language": "CZ"
       },
-      "status": "k-vytvoreni",
       "sources": [
         {
           "url": "https://akordy.kytary.cz/song/kavu-si-osladim",
@@ -13097,7 +13105,30 @@
             "F#mi7"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "E",
+          "H7",
+          "E",
+          "E7",
+          "A",
+          "E",
+          "H7",
+          "E"
+        ],
+        [
+          "E",
+          "H7",
+          "E",
+          "G#7",
+          "C#mi",
+          "F#7",
+          "F#mi7",
+          "H7"
+        ]
+      ],
+      "added": "2026-12-27"
     },
     {
       "title": "Křídla z mýdla",
