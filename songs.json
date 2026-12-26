@@ -9759,12 +9759,19 @@
       "title": "Inzerát",
       "slug": "inzerat",
       "author": "Kryštof",
-      "chords": [],
+      "chords": [
+        "A",
+        "E",
+        "H",
+        "C#mi",
+        "G#mi",
+        "C#mi7/H",
+        "F#mi"
+      ],
       "tags": {
         "capo": false,
         "language": "CZ"
       },
-      "status": "k-vytvoreni",
       "sources": [
         {
           "url": "https://akordy.kytary.cz/song/inzerat",
@@ -9791,7 +9798,51 @@
             "H"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "A"
+        ],
+        [
+          "E",
+          "A"
+        ],
+        [
+          "H",
+          "C#mi",
+          "A"
+        ],
+        [
+          "E",
+          "G#mi",
+          "C#mi",
+          "C#mi7/H",
+          "A"
+        ],
+        [
+          "A",
+          "C#mi",
+          "H",
+          "F#mi"
+        ],
+        [
+          "A",
+          "E",
+          "C#mi",
+          "F#mi",
+          "A",
+          "C#mi",
+          "H"
+        ],
+        [
+          "E",
+          "G#mi",
+          "C#mi",
+          "A",
+          "E"
+        ]
+      ],
+      "added": "2026-12-26"
     },
     {
       "title": "Inženýrská",
