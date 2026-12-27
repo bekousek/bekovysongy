@@ -20470,12 +20470,22 @@
       "title": "Prachovské skály",
       "slug": "prachovske-skaly",
       "author": "Ivan Mládek",
-      "chords": [],
+      "chords": [
+        "Cmi",
+        "C7",
+        "Fmi",
+        "G7",
+        "D7",
+        "B7",
+        "Eb",
+        "Eb7",
+        "Ab",
+        "F7"
+      ],
       "tags": {
         "capo": false,
         "language": "CZ"
       },
-      "status": "k-vytvoreni",
       "sources": [
         {
           "url": "https://akordy.kytary.cz/song/prachovske-skaly",
@@ -20507,7 +20517,39 @@
             "D7"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "Cmi"
+        ],
+        [
+          "Cmi",
+          "C7",
+          "Fmi",
+          "G7",
+          "Cmi",
+          "D7",
+          "G7",
+          "Cmi",
+          "B7"
+        ],
+        [
+          "Eb",
+          "B7"
+        ],
+        [
+          "Eb",
+          "Eb7",
+          "Ab",
+          "Eb",
+          "F7"
+        ],
+        [
+          "B7",
+          "Eb"
+        ]
+      ],
+      "added": "2026-12-27"
     },
     {
       "title": "Praha Vídeň",
@@ -21037,12 +21079,18 @@
       "title": "Pánu Bohu do oken",
       "slug": "panu-bohu-do-oken",
       "author": "Tomáš Klus",
-      "chords": [],
+      "chords": [
+        "A",
+        "E",
+        "H",
+        "F#",
+        "C",
+        "G"
+      ],
       "tags": {
         "capo": false,
         "language": "CZ"
       },
-      "status": "k-vytvoreni",
       "sources": [
         {
           "url": "https://akordy.kytary.cz/song/panu-bohu-do-oken",
@@ -21066,7 +21114,22 @@
             "G"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "A",
+          "E"
+        ],
+        [
+          "H",
+          "F#"
+        ],
+        [
+          "C",
+          "G"
+        ]
+      ],
+      "added": "2026-12-27"
     },
     {
       "title": "Pár přátel",
@@ -21384,12 +21447,22 @@
       "title": "Přítel",
       "slug": "pritel",
       "author": "Jaromír Nohavica",
-      "chords": [],
+      "chords": [
+        "A",
+        "E/G#",
+        "F#mi7",
+        "Esus4",
+        "E",
+        "Hmi",
+        "D",
+        "F#mi",
+        "E7",
+        "Dmaj7"
+      ],
       "tags": {
         "capo": false,
         "language": "CZ"
       },
-      "status": "k-vytvoreni",
       "sources": [
         {
           "url": "https://akordy.kytary.cz/song/pritel",
@@ -21415,7 +21488,59 @@
             "F#mi"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "A",
+          "E/G#",
+          "F#mi7",
+          "Esus4",
+          "E",
+          "Hmi",
+          "D",
+          "A",
+          "E/G#"
+        ],
+        [
+          "Hmi",
+          "D",
+          "A",
+          "F#mi",
+          "Hmi",
+          "E7",
+          "Dmaj7",
+          "A",
+          "E/G#",
+          "F#mi",
+          "Esus4",
+          "E"
+        ],
+        [
+          "E/G#",
+          "F#mi",
+          "Esus4",
+          "E",
+          "Hmi",
+          "D",
+          "A",
+          "E/G#"
+        ],
+        [
+          "Hmi",
+          "D",
+          "A",
+          "F#mi",
+          "Hmi",
+          "E7",
+          "Dmaj7",
+          "A",
+          "E/G#",
+          "F#mi",
+          "E",
+          "A"
+        ]
+      ],
+      "added": "2026-12-27"
     },
     {
       "title": "Půlnoční",
