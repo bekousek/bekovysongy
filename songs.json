@@ -20992,12 +20992,16 @@
       "title": "Pumped up kicks",
       "slug": "pumped-up-kicks",
       "author": "Foster the People",
-      "chords": [],
+      "chords": [
+        "Emi",
+        "G",
+        "D",
+        "A"
+      ],
       "tags": {
         "capo": false,
         "language": "EN"
       },
-      "status": "k-vytvoreni",
       "sources": [
         {
           "url": "https://akordy.kytary.cz/song/pumped-up-kicks",
@@ -21017,7 +21021,16 @@
             "B"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "Emi",
+          "G",
+          "D",
+          "A"
+        ]
+      ],
+      "added": "2026-12-27"
     },
     {
       "title": "Punčocháče",
