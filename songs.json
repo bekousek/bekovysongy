@@ -19689,12 +19689,17 @@
       "title": "Po schodoch",
       "slug": "po-schodoch",
       "author": "Richard Müller",
-      "chords": [],
+      "chords": [
+        "Dmi",
+        "C",
+        "B",
+        "Ami",
+        "A"
+      ],
       "tags": {
         "capo": false,
         "language": "SK"
       },
-      "status": "k-vytvoreni",
       "sources": [
         {
           "url": "https://akordy.kytary.cz/song/po-schodoch",
@@ -19716,7 +19721,33 @@
             "A"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "Dmi",
+          "C",
+          "B",
+          "C"
+        ],
+        [
+          "C",
+          "Dmi",
+          "C",
+          "B"
+        ],
+        [
+          "Dmi",
+          "Ami",
+          "Dmi",
+          "C",
+          "Dmi",
+          "Ami",
+          "B",
+          "A",
+          "Dmi"
+        ]
+      ],
+      "added": "2026-12-27"
     },
     {
       "title": "Pochod marodů",
