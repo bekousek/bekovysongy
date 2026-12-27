@@ -7668,12 +7668,16 @@
       "title": "Scar tissue",
       "slug": "scar-tissue",
       "author": "Red Hot Chili Peppers",
-      "chords": [],
+      "chords": [
+        "F",
+        "C",
+        "Dmi",
+        "Fsus2"
+      ],
       "tags": {
         "capo": false,
         "language": "EN"
       },
-      "status": "k-vytvoreni",
       "sources": [
         {
           "url": "https://akordy.kytary.cz/song/scar-tissue",
@@ -7693,7 +7697,29 @@
             "Fsus2"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "F",
+          "C",
+          "Dmi",
+          "C",
+          "F",
+          "Fsus2",
+          "C",
+          "Dmi"
+        ],
+        [
+          "F",
+          "Dmi"
+        ],
+        [
+          "Dmi",
+          "C",
+          "Dmi"
+        ]
+      ],
+      "added": "2026-12-27"
     },
     {
       "title": "Spěchám",
