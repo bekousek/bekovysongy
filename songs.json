@@ -21870,12 +21870,15 @@
       "title": "Ring of fire",
       "slug": "ring-of-fire",
       "author": "Johnny Cash",
-      "chords": [],
+      "chords": [
+        "G",
+        "C",
+        "D"
+      ],
       "tags": {
         "capo": false,
         "language": "EN"
       },
-      "status": "k-vytvoreni",
       "sources": [
         {
           "url": "https://akordy.kytary.cz/song/ring-of-fire",
@@ -21893,7 +21896,22 @@
             "D"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "G",
+          "C",
+          "G",
+          "D",
+          "G"
+        ],
+        [
+          "D",
+          "C",
+          "G"
+        ]
+      ],
+      "added": "2026-12-27"
     },
     {
       "title": "Riptide",
