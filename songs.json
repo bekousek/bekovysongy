@@ -21598,12 +21598,16 @@
       "title": "Racci",
       "slug": "racci",
       "author": "Cermaque",
-      "chords": [],
+      "chords": [
+        "Emi",
+        "G",
+        "Hmi",
+        "A"
+      ],
       "tags": {
         "capo": false,
         "language": "CZ"
       },
-      "status": "k-vytvoreni",
       "sources": [
         {
           "url": "https://tabs.ultimate-guitar.com/tab/cermaque/racci-chords-4380236",
@@ -21614,7 +21618,16 @@
             "A"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "Emi",
+          "G",
+          "Hmi",
+          "A"
+        ]
+      ],
+      "added": "2026-12-27"
     },
     {
       "title": "Raci v práci",
