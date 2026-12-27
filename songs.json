@@ -7611,12 +7611,17 @@
       "title": "Rád chodím na poštu",
       "slug": "rad-chodim-na-postu",
       "author": "Pokáč",
-      "chords": [],
+      "chords": [
+        "C",
+        "G",
+        "F",
+        "Dmi",
+        "Ami"
+      ],
       "tags": {
         "capo": false,
         "language": "CZ"
       },
-      "status": "k-vytvoreni",
       "sources": [
         {
           "url": "https://akordy.kytary.cz/song/rad-chodim-na-postu",
@@ -7638,7 +7643,26 @@
             "Dmi"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "C",
+          "G",
+          "F",
+          "C",
+          "F",
+          "C",
+          "Dmi",
+          "G"
+        ],
+        [
+          "F",
+          "Ami",
+          "Dmi",
+          "G"
+        ]
+      ],
+      "added": "2026-12-27"
     },
     {
       "title": "Scar tissue",
@@ -21047,12 +21071,22 @@
       "title": "Purpura",
       "slug": "purpura",
       "author": "Jiří Suchý, Jiří Šlitr",
-      "chords": [],
+      "chords": [
+        "Eb",
+        "Cmi",
+        "Fmi",
+        "B",
+        "Ab",
+        "Eb/G",
+        "Eb7",
+        "F",
+        "C7/G",
+        "B7"
+      ],
       "tags": {
         "capo": false,
         "language": "CZ"
       },
-      "status": "k-vytvoreni",
       "authors": [
         "Jiří Suchý",
         "Jiří Šlitr"
@@ -21086,7 +21120,54 @@
             "B"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "Eb",
+          "Cmi",
+          "Fmi",
+          "B"
+        ],
+        [
+          "Eb",
+          "Ab",
+          "Eb",
+          "B",
+          "Ab",
+          "Eb/G",
+          "B"
+        ],
+        [
+          "Eb",
+          "Ab",
+          "Eb",
+          "B",
+          "Eb",
+          "Ab",
+          "Eb",
+          "Eb7"
+        ],
+        [
+          "Ab",
+          "Eb",
+          "Cmi",
+          "F",
+          "B",
+          "Ab",
+          "C7/G",
+          "B7"
+        ],
+        [
+          "Eb",
+          "Ab",
+          "Eb",
+          "B7",
+          "Eb",
+          "Ab",
+          "Eb"
+        ]
+      ],
+      "added": "2026-12-27"
     },
     {
       "title": "Pánu Bohu do oken",
@@ -22311,12 +22392,40 @@
       "title": "Růže z Texasu",
       "slug": "ruze-z-texasu",
       "author": "Waldemar Matuška",
-      "chords": [],
+      "chords": [
+        "F7",
+        "B",
+        "F",
+        "Dmi",
+        "G7",
+        "C7",
+        "D7",
+        "Gmi",
+        "G",
+        "C#7",
+        "F#",
+        "F#7",
+        "H",
+        "D#mi",
+        "G#7",
+        "D#7",
+        "Abmi",
+        "C",
+        "Emi",
+        "A7",
+        "E7",
+        "Ami",
+        "G#",
+        "C#",
+        "Fmi",
+        "B7",
+        "Bmi",
+        "E"
+      ],
       "tags": {
         "capo": false,
         "language": "CZ"
       },
-      "status": "k-vytvoreni",
       "sources": [
         {
           "url": "https://akordy.kytary.cz/song/ruze-z-texasu",
@@ -22387,7 +22496,112 @@
             "H"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "F7",
+          "B",
+          "F",
+          "Dmi",
+          "G7",
+          "C7",
+          "F",
+          "F7",
+          "B",
+          "F",
+          "Dmi",
+          "D7",
+          "Gmi",
+          "C7",
+          "F"
+        ],
+        [
+          "B",
+          "F",
+          "Dmi",
+          "G",
+          "C7",
+          "F",
+          "F7",
+          "B",
+          "F",
+          "D7",
+          "Gmi",
+          "C7",
+          "F",
+          "C#7"
+        ],
+        [
+          "F#",
+          "F#7",
+          "H",
+          "F#",
+          "D#mi",
+          "G#7",
+          "C#7",
+          "F#",
+          "F#7",
+          "H",
+          "F#",
+          "D#7",
+          "Abmi",
+          "C#7",
+          "F#"
+        ],
+        [
+          "G",
+          "G7",
+          "C",
+          "G",
+          "Emi",
+          "A7",
+          "D7",
+          "G",
+          "G7",
+          "C",
+          "G",
+          "E7",
+          "Ami",
+          "D7",
+          "G"
+        ],
+        [
+          "G#",
+          "G#7",
+          "C#",
+          "G#",
+          "Fmi",
+          "B7",
+          "D#7",
+          "G#",
+          "G#7",
+          "C#",
+          "G#",
+          "F7",
+          "Bmi",
+          "D#7",
+          "G#"
+        ],
+        [
+          "C#",
+          "G#",
+          "Fmi",
+          "B",
+          "D#7",
+          "G#",
+          "G#7",
+          "C#",
+          "G#",
+          "F",
+          "Bmi",
+          "D#7",
+          "G#",
+          "F#",
+          "E",
+          "G#"
+        ]
+      ],
+      "added": "2026-12-27"
     },
     {
       "title": "S tebou mě baví svět",
