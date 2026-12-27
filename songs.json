@@ -23053,12 +23053,17 @@
       "title": "Scarborough fair",
       "slug": "scarborough-fair",
       "author": "Simon & Garfunkel",
-      "chords": [],
+      "chords": [
+        "Ami",
+        "G",
+        "C",
+        "D",
+        "G/H"
+      ],
       "tags": {
         "capo": false,
         "language": "EN"
       },
-      "status": "k-vytvoreni",
       "sources": [
         {
           "url": "https://akordy.kytary.cz/song/scarborough-fair",
@@ -23079,18 +23084,42 @@
             "G/B"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "Ami",
+          "G"
+        ],
+        [
+          "Ami",
+          "C"
+        ],
+        [
+          "D",
+          "Ami",
+          "C",
+          "G/H"
+        ]
+      ],
+      "added": "2026-12-27"
     },
     {
       "title": "Schody z nebe",
       "slug": "schody-z-nebe",
       "author": "Tereza Kerndlová",
-      "chords": [],
+      "chords": [
+        "Hmi",
+        "Gmaj7",
+        "D",
+        "F#mi/C",
+        "F#mi/C#",
+        "G",
+        "A"
+      ],
       "tags": {
         "capo": false,
         "language": "CZ"
       },
-      "status": "k-vytvoreni",
       "sources": [
         {
           "url": "https://akordy.kytary.cz/song/schody-z-nebe",
@@ -23114,7 +23143,40 @@
             "A"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "Hmi",
+          "Gmaj7",
+          "D",
+          "F#mi/C"
+        ],
+        [
+          "Hmi",
+          "Gmaj7",
+          "D",
+          "F#mi/C#"
+        ],
+        [
+          "Hmi",
+          "G",
+          "D",
+          "A"
+        ],
+        [
+          "D",
+          "A",
+          "Hmi",
+          "G"
+        ],
+        [
+          "D",
+          "A",
+          "G",
+          "A"
+        ]
+      ],
+      "added": "2026-12-27"
     },
     {
       "title": "Schovaná",
