@@ -20711,12 +20711,17 @@
       "title": "Proklínám",
       "slug": "proklinam",
       "author": "Janek Ledecký",
-      "chords": [],
+      "chords": [
+        "Ami",
+        "F",
+        "Dmi",
+        "C",
+        "G"
+      ],
       "tags": {
         "capo": false,
         "language": "CZ"
       },
-      "status": "k-vytvoreni",
       "sources": [
         {
           "url": "https://akordy.kytary.cz/song/proklinam",
@@ -20738,7 +20743,30 @@
             "G"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "Ami",
+          "F",
+          "Dmi",
+          "C",
+          "G",
+          "Ami",
+          "F",
+          "Dmi",
+          "G",
+          "C",
+          "Ami",
+          "F",
+          "C",
+          "G",
+          "Ami",
+          "F",
+          "Dmi",
+          "G"
+        ]
+      ],
+      "added": "2026-12-27"
     },
     {
       "title": "Proměny",
