@@ -23238,12 +23238,17 @@
       "title": "Seven nation army",
       "slug": "seven-nation-army",
       "author": "The White Stripes",
-      "chords": [],
+      "chords": [
+        "Emi",
+        "G",
+        "C",
+        "H",
+        "A"
+      ],
       "tags": {
         "capo": false,
         "language": "EN"
       },
-      "status": "k-vytvoreni",
       "sources": [
         {
           "url": "https://akordy.kytary.cz/song/seven-nation-army",
@@ -23265,7 +23270,35 @@
             "A"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "Emi",
+          "G",
+          "C",
+          "H"
+        ],
+        [
+          "G",
+          "A"
+        ],
+        [
+          "Emi",
+          "G",
+          "C",
+          "H",
+          "G",
+          "A"
+        ],
+        [
+          "Emi",
+          "G",
+          "C",
+          "H",
+          "Emi"
+        ]
+      ],
+      "added": "2026-12-27"
     },
     {
       "title": "Severní vítr",
