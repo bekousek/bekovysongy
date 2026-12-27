@@ -21255,12 +21255,18 @@
       "title": "Pár přátel",
       "slug": "par-pratel",
       "author": "Michal David",
-      "chords": [],
+      "chords": [
+        "A",
+        "D",
+        "E",
+        "Hmi",
+        "E7",
+        "A7"
+      ],
       "tags": {
         "capo": false,
         "language": "CZ"
       },
-      "status": "k-vytvoreni",
       "sources": [
         {
           "url": "https://akordy.kytary.cz/song/par-pratel",
@@ -21282,7 +21288,50 @@
             "Hmi"
           ]
         }
-      ]
+      ],
+      "progression": [
+        [
+          "A"
+        ],
+        [
+          "A",
+          "D",
+          "A"
+        ],
+        [
+          "A",
+          "E",
+          "Hmi",
+          "D",
+          "A"
+        ],
+        [
+          "A",
+          "E",
+          "Hmi",
+          "D",
+          "A",
+          "E"
+        ],
+        [
+          "E",
+          "A",
+          "D"
+        ],
+        [
+          "E",
+          "Hmi",
+          "E",
+          "E7",
+          "A",
+          "A7",
+          "D",
+          "Hmi",
+          "E",
+          "A"
+        ]
+      ],
+      "added": "2026-12-28"
     },
     {
       "title": "Pátá",
