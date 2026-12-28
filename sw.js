@@ -222,6 +222,10 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(event.request.url);
   if (url.origin !== self.location.origin) return; // e.g. Google Sign-In on /admin
 
+  // Video goes straight to the network: players ask for it in ranges, a 206
+  // can't be stored, and it's far too big for the offline songbook anyway.
+  if (url.pathname.endsWith('.mp4')) return;
+
   // songs.json: the admin, the random pick and the search all read it, and
   // cache-first could serve a returning visitor a stale song list
   // indefinitely. song-previews.json rides along: it's regenerated whenever

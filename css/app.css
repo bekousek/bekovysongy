@@ -448,6 +448,39 @@ h1 { font-size: var(--fs-h1); line-height: 1.15; font-weight: 600; letter-spacin
 .sheet::backdrop { background: rgba(0, 0, 0, 0.6); }
 @keyframes sheet-in { from { transform: translateY(40px); opacity: 0; } }
 
+/* What's new: the video in a window of its own, in the middle on every
+   screen. The stage keeps the video's 4:5 and shrinks with the height, so a
+   phone on its side sees all of it. */
+.news {
+  --news-w: min(calc(100vw - 32px), 420px, calc((100vh - 88px) * 0.8));
+  --news-w: min(calc(100vw - 32px), 420px, calc((100dvh - 88px) * 0.8));
+  position: fixed; inset: 0; margin: auto;
+  width: var(--news-w); height: fit-content; max-width: none; max-height: none;
+  border: 0; border-radius: 24px; overflow: hidden;
+  background: var(--surface); color: var(--text);
+}
+.news[open] { animation: sheet-in 240ms cubic-bezier(0.2, 0.8, 0.2, 1); }
+.news::backdrop { background: rgba(0, 0, 0, 0.6); }
+.news-head { display: flex; align-items: center; justify-content: space-between; height: 56px; padding: 0 6px 0 20px; }
+.news-head h2 { font-size: 20px; font-weight: 600; }
+.news-head h2:focus { outline: none; }
+.news-close { color: var(--text); }
+.news-stage { position: relative; }
+.news-stage video { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; background: var(--ground); }
+.news-play { position: absolute; inset: 0; width: 100%; display: grid; place-items: center; }
+.news-play:focus-visible { outline-offset: -4px; }
+.news-play > span {
+  width: 76px; height: 76px; border-radius: 50%; align-items: center; justify-content: center;
+  background: var(--accent); color: var(--on-accent);
+  transition: transform 120ms ease-out;
+}
+.news-play .icon { width: 34px; height: 34px; }
+.news-play:active > span { transform: scale(0.94); }
+.news-error { position: absolute; inset: auto 12px 12px; padding: 12px 16px; border-radius: 16px; background: var(--raised); font-weight: 600; }
+.news-btn { flex: none; margin: -4px -8px 0 0; }
+.news-btn .icon { width: 24px; height: 24px; }
+@media (hover: hover) { .news-btn:hover, .news-close:hover { background: var(--raised); color: var(--text); } }
+
 .sheet-grip { width: 40px; height: 4px; border-radius: 2px; background: var(--control); margin: 10px auto 0; }
 .sheet-head { display: flex; align-items: center; justify-content: space-between; padding: 6px 8px 4px 20px; }
 .sheet-head h2 { font-size: 20px; font-weight: 600; }

@@ -159,9 +159,12 @@
 
     <!-- ===== Večer ===== -->
     <section class="view" id="view-vecer" data-view="vecer" aria-labelledby="h-vecer" hidden>
-      <div class="view-head">
-        <h1 id="h-vecer">Dnešní večer</h1>
-        <p class="view-sub" id="vecer-sub"></p>
+      <div class="view-head view-head-row">
+        <div>
+          <h1 id="h-vecer">Dnešní večer</h1>
+          <p class="view-sub" id="vecer-sub"></p>
+        </div>
+        <button type="button" class="icon-btn news-btn" data-news aria-label="Co je nového (video)" title="Co je nového"><span data-icon="video"></span></button>
       </div>
 
       <!-- Shared with the party: connection, who's here, what you may do -->
@@ -229,9 +232,12 @@
 
     <!-- ===== Moje ===== -->
     <section class="view" id="view-moje" data-view="moje" aria-labelledby="h-moje" hidden>
-      <div class="view-head">
-        <h1 id="h-moje">Moje</h1>
-        <p class="view-sub">Ukládá se jen v tomhle prohlížeči.</p>
+      <div class="view-head view-head-row">
+        <div>
+          <h1 id="h-moje">Moje</h1>
+          <p class="view-sub">Ukládá se jen v tomhle prohlížeči.</p>
+        </div>
+        <button type="button" class="icon-btn news-btn" data-news aria-label="Co je nového (video)" title="Co je nového"><span data-icon="video"></span></button>
       </div>
 
       <div class="block-head">
@@ -277,6 +283,20 @@
     </div>
     <div class="sheet-body" id="sheet-body"></div>
     <div class="sheet-foot" id="sheet-foot"></div>
+  </dialog>
+
+  <!-- What's new, as a video. Opens by itself once per device, in Večer or
+       Moje; the camera button in those two tabs brings it back. -->
+  <dialog class="news" id="news" aria-labelledby="news-title">
+    <div class="news-head">
+      <h2 id="news-title" tabindex="-1" autofocus>Co je nového</h2>
+      <button type="button" class="icon-btn news-close" id="news-close" aria-label="Zavřít"><span data-icon="x"></span></button>
+    </div>
+    <div class="news-stage">
+      <video id="news-video" src="assets/novinky.mp4" poster="assets/novinky.jpg" width="864" height="1080" preload="none" playsinline></video>
+      <button type="button" class="news-play" id="news-play" aria-label="Přehrát video"><span data-icon="play"></span></button>
+      <p class="news-error" id="news-error" role="alert" hidden>Video se nenačetlo. Zkus to znovu, až budeš mít signál.</p>
+    </div>
   </dialog>
 
   <script src="js/chord-theory.js"></script>

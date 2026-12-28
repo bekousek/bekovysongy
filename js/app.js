@@ -742,6 +742,62 @@
     if (!inside) closeSheet();
   });
 
+  // ---- what's new, as a video ---------------------------------------------
+
+  // Opens by itself the first time this device looks into Večer or Moje and
+  // never on the song list: who came to play isn't held up. The camera button
+  // in those two tabs opens it again. A new video gets a new id here, and
+  // everybody sees that one once.
+  const NEWS_ID = '2026-12';
+  const NEWS_KEY = 'bs_news_seen';
+  const news = $('news');
+  const newsVideo = $('news-video');
+  const newsPlay = $('news-play');
+  let newsShown = false;     // for browsers that don't let us store anything
+
+  function openNews() {
+    newsShown = true;
+    try { localStorage.setItem(NEWS_KEY, NEWS_ID); } catch (e) { /* shown again next time */ }
+    if (!news.open) news.showModal();
+  }
+
+  function offerNews(view) {
+    if (view !== 'vecer' && view !== 'moje') return;
+    // Without a signal there's nothing to play: it waits for the next visit.
+    if (newsShown || sheet.open || !navigator.onLine) return;
+    try { if (localStorage.getItem(NEWS_KEY) === NEWS_ID) return; } catch (e) { /* not stored */ }
+    openNews();
+  }
+
+  // It starts on a tap and with sound; the player's own controls take over.
+  function playNews() {
+    $('news-error').hidden = true;
+    newsPlay.hidden = true;
+    newsVideo.controls = true;
+    if (newsVideo.error) newsVideo.load();
+    newsVideo.play().catch((e) => {
+      if (e.name === 'AbortError') return; // closed before it started
+      newsVideo.controls = false;
+      newsPlay.hidden = false;
+      $('news-error').hidden = e.name === 'NotAllowedError';
+    });
+  }
+
+  function resetNews() {
+    newsVideo.pause();
+    newsVideo.controls = false;
+    newsPlay.hidden = false;
+    $('news-error').hidden = true;
+    if (newsVideo.readyState) newsVideo.load(); // back to the poster
+  }
+
+  newsPlay.addEventListener('click', playNews);
+  newsVideo.addEventListener('ended', resetNews);
+  news.addEventListener('close', resetNews);
+  $('news-close').addEventListener('click', () => news.close());
+  news.addEventListener('click', (e) => { if (e.target === news) news.close(); });
+  document.querySelectorAll('[data-news]').forEach(b => b.addEventListener('click', openNews));
+
   // ---- printing: pick songs, get one PDF (js/songbook-pdf.js) -------------
 
   const PRINT_KEY = 'bs_print_pick';
@@ -1343,7 +1399,7 @@
     // opened. Anywhere else in the list the move only counts as seen, so a
     // song opened from search isn't swapped for theirs on arrival.
     const move = EV.takeMove();
-    if (move && currentView === 'vecer' && !sheet.open) location.href = setlistHref(move);
+    if (move && currentView === 'vecer' && !sheet.open && !news.open) location.href = setlistHref(move);
   });
 
   // A second, explicit tap for what changes the evening for everybody.
@@ -1697,6 +1753,7 @@
 
     const y = toTop || r.view === 'artist' ? 0 : (scrollByView[r.view] || 0);
     scroller.scrollTo({ top: y, behavior: 'instant' });
+    if (ready) offerNews(r.view);
   }
 
   document.querySelectorAll('.tab').forEach(t => {
