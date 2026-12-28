@@ -39,7 +39,7 @@ const DB_KEYS = ['C', 'Csharp', 'D', 'Eb', 'E', 'F', 'Fsharp', 'G', 'Ab', 'A', '
 const DB_BASS = ['C', 'C#', 'D', 'D#', 'E', 'F', 'F#', 'G', 'G#', 'A', 'Bb', 'B'];
 const DB_SUFFIX = {
   maj: 'major', min: 'minor', 7: '7', m7: 'm7', maj7: 'maj7', 6: '6', m6: 'm6',
-  sus2: 'sus2', sus4: 'sus4', '7sus4': '7sus4', add9: 'add9', 9: '9', m9: 'm9', '7b9': '7b9',
+  sus2: 'sus2', sus4: 'sus4', '7sus4': '7sus4', add9: 'add9', madd9: 'madd9', 9: '9', m9: 'm9', '7b9': '7b9',
   dim7: 'dim7', m7b5: 'm7b5', aug: 'aug', aug7: 'aug7',
 };
 
@@ -129,7 +129,8 @@ for (const q of Object.keys(CD.QUALITIES)) {
         : { frets: [-1, onA, onA + 2, onA + 2, -1, -1], barres: [] };
       if (!CD.verify(v.frets, chord)) problems.push(`power chord on ${pc} fails the check`);
     } else {
-      v = pick(withTrims(positions(DB_KEYS[pc], DB_SUFFIX[q])), chord);
+      // What chords-db lacks is searched for on the first frets, like the slash chords.
+      v = pick(withTrims(positions(DB_KEYS[pc], DB_SUFFIX[q])), chord) || search(chord, 1, 4);
       if (!v) {
         problems.push(`no voicing in chords-db passes the check for ${q} on ${DB_KEYS[pc]}`);
         continue;
